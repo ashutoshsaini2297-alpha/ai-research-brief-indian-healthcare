@@ -1,7 +1,11 @@
 # Project status
 
-**Stage:** Focused literature-based briefing prepared.
+**Status:** Focused literature-based research brief prepared.
 
-Completed: research question, selected guidance synthesis, management implications, evidence gaps and references.
+## Implemented
+- Research question, governance synthesis, management implications and evidence gaps.
+- Source matrix distinguishing guidance from consensus recommendations.
+- Automated artifact validation: passing.
 
-Pending: verify all bibliographic details against original publications and expand the literature review if a broader assignment scope is required. No empirical Indian hospital outcomes are claimed.
+## Still required
+Check the original publications in full, add page/section-level references where appropriate and complete a final human editorial review. This is not a systematic review or an empirical study of Indian hospitals.
