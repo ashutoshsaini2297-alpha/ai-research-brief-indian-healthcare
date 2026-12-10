@@ -1,23 +1,16 @@
-# Ai Research Brief Indian Healthcare
+# Research Brief: AI Governance in Indian Healthcare Management
 
-**Course:** Prompt Engineering, AI & ML | MBA Healthcare, Chitkara Business School | Day 6
+**Course:** Prompt Engineering, AI & ML | MBA Healthcare, Chitkara Business School | Day 6  
 **Author:** Ashutosh Saini
 
 ## Objective
-Cited AI research brief with prompt log, correction log and AI-use disclosure.
+Summarise selected international guidance and derive practical governance questions for Indian hospital managers considering AI-enabled workflows.
 
-## Project status
-Starter repository prepared for the course portfolio. Complete the experiment, add genuine evidence and update this README before presenting it as finished.
+## Contents
+- `research_brief.md`: scope, findings, management implications, governance pack, evidence gaps and references.
 
-## Suggested contents
-- `README.md` — project overview and reproducibility notes.
-- `prompts/` or `src/` — prompts or implementation.
-- `data/` — synthetic or public data only.
-- `results/` — actual outputs and evaluation evidence.
-- `limitations.md` — known limitations and safety considerations.
+## Evidence base
+The brief draws on WHO's 2021 ethics and governance guidance and the 2025 BMJ FUTURE-AI consensus guideline. These sources provide principles and recommendations; they do not establish adoption rates, ROI or outcomes for Indian hospitals.
 
-## Safety and integrity
-Use fictional or public data only. Do not upload patient identifiers, API keys or confidential hospital documents. Clearly distinguish prototype behaviour from validated results.
-
-## AI use
-Disclose the AI tools used and independently verify important outputs. Write the personal reflection after completing the work.
+## Limitation
+This is a focused literature-based briefing, not a systematic review or empirical survey. Verify references and consult original sources before formal submission.
